@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GRAIL - Men's Streetwear</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-text">GRAIL</div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">GRAIL<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#new" class="nav-link">New Drops</a></li>
+        <li><a href="#catalog" class="nav-link">Catalog</a></li>
+        <li><a href="#lookbook" class="nav-link">Lookbook</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-btn search-toggle" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-btn cart-toggle" aria-label="Cart" id="cartToggle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="nav-btn menu-toggle" id="menuToggle" aria-label="Menu">
+          <span class="hamburger"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links">
+      <li><a href="#new">New Drops</a></li>
+      <li><a href="#catalog">Catalog</a></li>
+      <li><a href="#lookbook">Lookbook</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-container">
+      <input type="text" class="search-input" id="searchInput" placeholder="Search products..." autocomplete="off">
+      <button class="search-close" id="searchClose">&times;</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">SS26 Collection</p>
+      <h1 class="hero-title">
+        <span class="hero-line">Elevated</span>
+        <span class="hero-line">Street<em>wear</em></span>
+      </h1>
+      <p class="hero-sub">Where minimalism meets the streets. Curated pieces for the modern man.</p>
+      <div class="hero-actions">
+        <a href="#catalog" class="btn btn-primary">Shop Now</a>
+        <a href="#lookbook" class="btn btn-ghost">View Lookbook</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- Marquee -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>New Arrivals &mdash;</span>
+      <span>Free Shipping Over $150 &mdash;</span>
+      <span>Sustainable Materials &mdash;</span>
+      <span>Limited Editions &mdash;</span>
+      <span>New Arrivals &mdash;</span>
+      <span>Free Shipping Over $150 &mdash;</span>
+      <span>Sustainable Materials &mdash;</span>
+      <span>Limited Editions &mdash;</span>
+    </div>
+  </div>
+
+  <!-- New Drops -->
+  <section class="section" id="new">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">New Drops</h2>
+        <p class="section-sub">Fresh arrivals, limited quantities.</p>
+      </div>
+      <div class="drops-grid">
+        <div class="drop-card drop-featured" data-product="oversized-tee">
+          <div class="drop-img" style="background-color: #1a1a1a;">
+            <div class="product-visual">
+              <div class="tee-graphic">
+                <div class="tee-shape"></div>
+                <span class="tee-label">OG</span>
+              </div>
+            </div>
+            <span class="drop-badge">Just Dropped</span>
+          </div>
+          <div class="drop-info">
+            <h3>Oversized Essential Tee</h3>
+            <p class="drop-price">$65</p>
+          </div>
+        </div>
+        <div class="drop-card" data-product="cargo-pants">
+          <div class="drop-img" style="background-color: #2a2a28;">
+            <div class="product-visual">
+              <div class="pants-graphic">
+                <div class="pants-shape"></div>
+              </div>
+            </div>
+          </div>
+          <div class="drop-info">
+            <h3>Tech Cargo Pants</h3>
+            <p class="drop-price">$145</p>
+          </div>
+        </div>
+        <div class="drop-card" data-product="hoodie">
+          <div class="drop-img" style="background-color: #1e1e1e;">
+            <div class="product-visual">
+              <div class="hoodie-graphic">
+                <div class="hoodie-shape"></div>
+                <span class="hoodie-label">G</span>
+              </div>
+            </div>
+          </div>
+          <div class="drop-info">
+            <h3>Heavyweight Hoodie</h3>
+            <p class="drop-price">$120</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="categories">
+        <a href="#catalog" class="category" data-filter="tops">
+          <span class="cat-number">01</span>
+          <h3 class="cat-name">Tops</h3>
+          <span class="cat-count">24 pieces</span>
+          <span class="cat-arrow">&rarr;</span>
+        </a>
+        <a href="#catalog" class="category" data-filter="bottoms">
+          <span class="cat-number">02</span>
+          <h3 class="cat-name">Bottoms</h3>
+          <span class="cat-count">18 pieces</span>
+          <span class="cat-arrow">&rarr;</span>
+        </a>
+        <a href="#catalog" class="category" data-filter="outerwear">
+          <span class="cat-number">03</span>
+          <h3 class="cat-name">Outerwear</h3>
+          <span class="cat-count">12 pieces</span>
+          <span class="cat-arrow">&rarr;</span>
+        </a>
+        <a href="#catalog" class="category" data-filter="accessories">
+          <span class="cat-number">04</span>
+          <h3 class="cat-name">Accessories</h3>
+          <span class="cat-count">30 pieces</span>
+          <span class="cat-arrow">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Catalog</h2>
+      </div>
+      <div class="catalog-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="tops">Tops</button>
+        <button class="filter-btn" data-filter="bottoms">Bottoms</button>
+        <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+        <button class="filter-btn" data-filter="accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section class="section section-dark" id="lookbook">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Lookbook</h2>
+        <p class="section-sub">SS26 &mdash; "Concrete Garden"</p>
+      </div>
+      <div class="lookbook-grid">
+        <div class="look-card look-tall">
+          <div class="look-img" style="background-color: #1a1a1a;">
+            <div class="look-visual">
+              <div class="look-figure figure-1"></div>
+              <span class="look-caption">Look 01</span>
+            </div>
+          </div>
+        </div>
+        <div class="look-card">
+          <div class="look-img" style="background-color: #222;">
+            <div class="look-visual">
+              <div class="look-figure figure-2"></div>
+              <span class="look-caption">Look 02</span>
+            </div>
+          </div>
+        </div>
+        <div class="look-card">
+          <div class="look-img" style="background-color: #1e1e1e;">
+            <div class="look-visual">
+              <div class="look-figure figure-3"></div>
+              <span class="look-caption">Look 03</span>
+            </div>
+          </div>
+        </div>
+        <div class="look-card look-wide">
+          <div class="look-img" style="background-color: #252525;">
+            <div class="look-visual">
+              <div class="look-figure figure-4"></div>
+              <span class="look-caption">Look 04</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Brand -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-left">
+          <span class="section-tag">04</span>
+          <h2 class="about-title">Built for<br>the streets,<br>designed for<br><em>everywhere.</em></h2>
+        </div>
+        <div class="about-right">
+          <p>GRAIL is a curated men's streetwear destination. We bridge the gap between high fashion sensibility and authentic street culture, bringing you pieces that speak without shouting.</p>
+          <p>Every item in our collection is chosen for its quality, design integrity, and versatility. No trends. No noise. Just timeless street essentials.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">200+</span>
+              <span class="stat-label">Curated Pieces</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Brands</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">15K+</span>
+              <span class="stat-label">Community</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="newsletter">
+        <h2 class="newsletter-title">Stay in the loop.</h2>
+        <p>Early access to drops, exclusive deals, and culture.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="your@email.com" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">GRAIL<span class="logo-dot">.</span></a>
+          <p>Elevated streetwear for the modern man.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="#catalog">New Arrivals</a></li>
+            <li><a href="#catalog">Tops</a></li>
+            <li><a href="#catalog">Bottoms</a></li>
+            <li><a href="#catalog">Outerwear</a></li>
+            <li><a href="#catalog">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Info</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter / X</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">Discord</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 GRAIL. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <p>Your bag is empty</p>
+        <a href="#catalog" class="btn btn-primary">Shop Now</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn btn-primary btn-full">Checkout</button>
+    </div>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal" id="productModal">
+    <button class="modal-close" id="modalClose">&times;</button>
+    <div class="modal-body">
+      <div class="modal-img" id="modalImg"></div>
+      <div class="modal-info" id="modalInfo"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
