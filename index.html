@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAISON — Fashion House</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">MAISON</a>
+    <div class="nav-links">
+      <a href="#store">Store</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#about">About</a>
+      <a href="#" class="cart-toggle" id="cartToggle">Bag (<span id="cartCount">0</span>)</a>
+    </div>
+    <button class="nav-menu" id="menuToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#store">Store</a>
+    <a href="#lookbook">Lookbook</a>
+    <a href="#about">About</a>
+    <a href="#" class="cart-toggle-mobile" id="cartToggleMobile">Bag (<span id="cartCountMobile">0</span>)</a>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="hero-subtitle">Spring / Summer 2026</p>
+      <h1 class="hero-title">The Art of<br>Quiet Luxury</h1>
+      <a href="#store" class="hero-cta">Explore Collection</a>
+    </div>
+  </header>
+
+  <!-- Store -->
+  <section class="store" id="store">
+    <div class="section-header">
+      <h2>Store</h2>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="tops">Tops</button>
+        <button class="filter" data-filter="bottoms">Bottoms</button>
+        <button class="filter" data-filter="outerwear">Outerwear</button>
+        <button class="filter" data-filter="accessories">Accessories</button>
+      </div>
+    </div>
+    <div class="product-grid" id="productGrid">
+      <!-- Products inserted by JS -->
+    </div>
+  </section>
+
+  <!-- Lookbook -->
+  <section class="lookbook" id="lookbook">
+    <div class="section-header">
+      <h2>Lookbook</h2>
+      <p class="section-desc">SS26 — Fluid Forms</p>
+    </div>
+    <div class="lookbook-grid" id="lookbookGrid">
+      <!-- Lookbook items inserted by JS -->
+    </div>
+  </section>
+
+  <!-- About / Brand Statement -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <h2>Our Philosophy</h2>
+      <p>MAISON is rooted in the belief that true elegance lies in restraint. Each piece is designed with intention — clean silhouettes, natural fabrics, and a palette drawn from the earth. We create garments meant to be worn, loved, and kept.</p>
+      <div class="about-details">
+        <div>
+          <h3>Materials</h3>
+          <p>Organic cotton, Italian wool, mulberry silk, and plant-dyed linen sourced from heritage mills.</p>
+        </div>
+        <div>
+          <h3>Craft</h3>
+          <p>Every garment is constructed in small batches with considered details — French seams, mother-of-pearl buttons, hand-finished hems.</p>
+        </div>
+        <div>
+          <h3>Sustainability</h3>
+          <p>We produce only what is needed. No excess inventory, no waste. Pre-orders ensure each piece finds its home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Stay in Touch</h2>
+    <p>Receive updates on new collections and exclusive previews.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="Your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">MAISON</span>
+        <p>&copy; 2026 MAISON. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Shipping & Returns</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Contact</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart" id="cart">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your bag is empty.</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="btn-checkout">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev">&lsaquo;</button>
+    <button class="lightbox-next" id="lightboxNext">&rsaquo;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img-wrapper">
+        <div class="lightbox-img" id="lightboxImg"></div>
+      </div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
